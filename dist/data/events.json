@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:51:00.367Z",
+  "generatedAt": "2026-12-02T16:08:12.700Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -24777,8 +24777,8 @@
       "registrationClosed": true,
       "registrationStatusAuthoritative": true,
       "competitionGrade": "",
-      "statusCode": "running",
-      "statusLabel": "比赛中",
+      "statusCode": "past",
+      "statusLabel": "已结束",
       "sourceSystem": "大正高尔夫 · 业余赛-大正高尔夫",
       "scheduleAuthority": "signup_detail",
       "seriesLabel": "业余赛-大正高尔夫",
