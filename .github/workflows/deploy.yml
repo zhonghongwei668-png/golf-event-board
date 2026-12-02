@@ -5,9 +5,8 @@ on:
     branches:
       - main
       - master
-  schedule:
-    # Offset from the top of the hour to reduce delayed or dropped scheduled runs.
-    - cron: "17,47 0-14 * * *"
+  # 定时触发由 Cloudflare Worker「golf-event-board-scheduler」精确派发（每小时一次），
+  # 此处不再使用 GitHub schedule（会降频/漂移/停摆）。Worker 通过 workflow_dispatch 触发。
   workflow_dispatch:
     inputs:
       notify_open_digest:
