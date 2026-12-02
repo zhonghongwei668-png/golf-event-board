@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:59:37.599Z",
+  "generatedAt": "2026-12-02T06:51:00.367Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -16384,40 +16384,6 @@
       "notes": ""
     },
     {
-      "id": "2026湖南省青少年高尔夫球精英赛-2026-10-01",
-      "category": "junior",
-      "categoryLabel": "青少年赛",
-      "color": "#c66a1f",
-      "name": "2026湖南省青少年高尔夫球精英赛",
-      "startDate": "2026-10-01",
-      "endDate": "2026-10-31",
-      "location": "待定/年历未列",
-      "sourceUrl": "https://www.cgagolf.org.cn/game_young.html",
-      "sourceLinks": [
-        {
-          "label": "官方信息源",
-          "url": "https://www.cgagolf.org.cn/game_young.html"
-        }
-      ],
-      "signupUrl": "",
-      "signupMethod": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
-      "requirement": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
-      "registrationStart": "",
-      "registrationEnd": "",
-      "registrationText": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
-      "registrationClosed": false,
-      "registrationStatusAuthoritative": false,
-      "competitionGrade": "4",
-      "statusCode": "past",
-      "statusLabel": "已结束",
-      "sourceSystem": "中高协年历接口",
-      "scheduleAuthority": "calendar_api",
-      "seriesLabel": "",
-      "externalIds": {},
-      "updatedFromOfficial": true,
-      "notes": ""
-    },
-    {
       "id": "2026年-朝阳杯-北京市朝阳区青少年高尔夫球系列赛第三站-2026-10-01",
       "category": "junior",
       "categoryLabel": "青少年赛",
@@ -21503,8 +21469,8 @@
       "registrationClosed": false,
       "registrationStatusAuthoritative": false,
       "competitionGrade": "7",
-      "statusCode": "running",
-      "statusLabel": "比赛中",
+      "statusCode": "past",
+      "statusLabel": "已结束",
       "sourceSystem": "中高协年历接口",
       "scheduleAuthority": "calendar_api",
       "seriesLabel": "",
@@ -26149,12 +26115,12 @@
       "registrationStart": "",
       "registrationEnd": "",
       "registrationText": "报名未公开/未开放",
-      "registrationOpen": true,
+      "registrationOpen": false,
       "registrationClosed": false,
       "registrationStatusAuthoritative": false,
       "competitionGrade": "",
-      "statusCode": "open",
-      "statusLabel": "可报名",
+      "statusCode": "pending",
+      "statusLabel": "待开放",
       "sourceSystem": "CLPGA官网/人工核实 + CLPGA官网接口",
       "scheduleAuthority": "official_api",
       "seriesLabel": "",
@@ -26340,6 +26306,47 @@
       "seriesLabel": "青少赛-大正高尔夫",
       "externalIds": {
         "dazheng": "5318"
+      },
+      "updatedFromOfficial": true,
+      "notes": ""
+    },
+    {
+      "id": "2026湖南省青少年高尔夫球精英赛-2026-10-01",
+      "category": "junior",
+      "categoryLabel": "青少年赛",
+      "color": "#c66a1f",
+      "name": "2026湖南省青少年高尔夫球精英赛",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "location": "湖南星河湾国际高尔夫俱乐部",
+      "sourceUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5369",
+      "sourceLinks": [
+        {
+          "label": "官方信息源",
+          "url": "https://www.cgagolf.org.cn/game_young.html"
+        },
+        {
+          "label": "大正赛事详情",
+          "url": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5369"
+        }
+      ],
+      "signupUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5369",
+      "signupMethod": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
+      "requirement": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
+      "registrationStart": "2026-12-02",
+      "registrationEnd": "2026-12-18",
+      "registrationText": "2026年12月02 ~ 18日",
+      "registrationOpen": true,
+      "registrationClosed": false,
+      "registrationStatusAuthoritative": true,
+      "competitionGrade": "4",
+      "statusCode": "open",
+      "statusLabel": "可报名",
+      "sourceSystem": "中高协年历接口 + 大正高尔夫 · 青少赛-大正高尔夫",
+      "scheduleAuthority": "signup_detail",
+      "seriesLabel": "青少赛-大正高尔夫",
+      "externalIds": {
+        "dazheng": "5369"
       },
       "updatedFromOfficial": true,
       "notes": ""
