@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:08:09.106Z",
+  "generatedAt": "2026-12-07T16:08:13.840Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -27444,28 +27444,6 @@
       "kind": "regulation",
       "source": "中国高尔夫球协会官方公告",
       "url": "https://www.cgagolf.org.cn/xnews_details/2499.html",
-      "matchedEventIds": []
-    },
-    {
-      "id": "cga-announcement-2492",
-      "sourceId": "2492",
-      "title": "中国高尔夫球协会关于印发第四届观澜湖全国青少年高尔夫球邀请赛暨2026观澜湖青少年系列赛-总决赛竞赛规程的通知",
-      "publishedAt": "2026-10-23",
-      "kind": "regulation",
-      "source": "中国高尔夫球协会官方公告",
-      "url": "https://www.cgagolf.org.cn/xnews_details/2492.html",
-      "matchedEventIds": [
-        "dazheng-5306"
-      ]
-    },
-    {
-      "id": "cga-announcement-2491",
-      "sourceId": "2491",
-      "title": "中国高尔夫球协会关于印发2026年汇丰中国青少年高尔夫球全明星冠军赛竞赛规程的通知",
-      "publishedAt": "2026-10-23",
-      "kind": "regulation",
-      "source": "中国高尔夫球协会官方公告",
-      "url": "https://www.cgagolf.org.cn/xnews_details/2491.html",
       "matchedEventIds": []
     }
   ]
