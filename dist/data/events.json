@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:08:16.630Z",
+  "generatedAt": "2026-12-08T10:08:17.924Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -26277,47 +26277,6 @@
       "notes": ""
     },
     {
-      "id": "2026湖南省青少年高尔夫球精英赛-2026-10-01",
-      "category": "junior",
-      "categoryLabel": "青少年赛",
-      "color": "#c66a1f",
-      "name": "2026湖南省青少年高尔夫球精英赛",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-20",
-      "location": "湖南星河湾国际高尔夫俱乐部",
-      "sourceUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5369",
-      "sourceLinks": [
-        {
-          "label": "官方信息源",
-          "url": "https://www.cgagolf.org.cn/game_young.html"
-        },
-        {
-          "label": "大正赛事详情",
-          "url": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5369"
-        }
-      ],
-      "signupUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5369",
-      "signupMethod": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
-      "requirement": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
-      "registrationStart": "2026-12-02",
-      "registrationEnd": "2026-12-18",
-      "registrationText": "2026年12月02 ~ 18日",
-      "registrationOpen": true,
-      "registrationClosed": false,
-      "registrationStatusAuthoritative": true,
-      "competitionGrade": "4",
-      "statusCode": "open",
-      "statusLabel": "可报名",
-      "sourceSystem": "中高协年历接口 + 大正高尔夫 · 青少赛-大正高尔夫",
-      "scheduleAuthority": "signup_detail",
-      "seriesLabel": "青少赛-大正高尔夫",
-      "externalIds": {
-        "dazheng": "5369"
-      },
-      "updatedFromOfficial": true,
-      "notes": ""
-    },
-    {
       "id": "dazheng-5363",
       "category": "junior",
       "categoryLabel": "青少年赛",
@@ -26998,6 +26957,47 @@
       "seriesLabel": "青少赛-超级荔枝",
       "externalIds": {
         "dazheng": "5368"
+      },
+      "updatedFromOfficial": true,
+      "notes": ""
+    },
+    {
+      "id": "2026湖南省青少年高尔夫球精英赛-2026-10-01",
+      "category": "junior",
+      "categoryLabel": "青少年赛",
+      "color": "#c66a1f",
+      "name": "2026湖南省青少年高尔夫球精英赛",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "location": "湖南星河湾国际高尔夫俱乐部",
+      "sourceUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5369",
+      "sourceLinks": [
+        {
+          "label": "官方信息源",
+          "url": "https://www.cgagolf.org.cn/game_young.html"
+        },
+        {
+          "label": "大正赛事详情",
+          "url": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5369"
+        }
+      ],
+      "signupUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5369",
+      "signupMethod": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
+      "requirement": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
+      "registrationStart": "2026-12-02",
+      "registrationEnd": "2026-12-25",
+      "registrationText": "2026年12月02 ~ 25日",
+      "registrationOpen": true,
+      "registrationClosed": false,
+      "registrationStatusAuthoritative": true,
+      "competitionGrade": "4",
+      "statusCode": "open",
+      "statusLabel": "可报名",
+      "sourceSystem": "中高协年历接口 + 大正高尔夫 · 青少赛-大正高尔夫",
+      "scheduleAuthority": "signup_detail",
+      "seriesLabel": "青少赛-大正高尔夫",
+      "externalIds": {
+        "dazheng": "5369"
       },
       "updatedFromOfficial": true,
       "notes": ""
