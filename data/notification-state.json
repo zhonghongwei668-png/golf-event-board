@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T05:08:20.188Z",
+  "updatedAt": "2026-12-08T05:37:02.823Z",
   "seenOpenEventKeys": {
     "external:dazheng:4833": "2026-07-10T07:52:02.900Z",
     "external:dazheng:4866": "2026-07-10T07:52:02.900Z",
@@ -1044,31 +1044,6 @@
     "external:dazheng:5372": "2026-12-03T02:08:10.786Z"
   },
   "messages": {
-    "5b89b57c4d1db5fe233855a9e4e7b25e94abffe8e2d0e677f7bc5befcb5484f0": {
-      "kind": "source-health",
-      "title": "高尔夫赛历信息源健康提醒",
-      "markdown": "### 高尔夫赛历信息源健康提醒\n检测时间：2026/10/8 21:23:37\n\n**【恢复】1 个信息源已恢复**\n- 中高协官方公告｜本次抓取 3 条\n\n[查看自动任务](https://zhonghongwei668-png.github.io/golf-event-board/)",
-      "createdAt": "2026-10-08T13:23:57.722Z",
-      "updatedAt": "2026-10-08T13:23:59.442Z",
-      "expectedTargetIds": [
-        "dingtalk-primary",
-        "dingtalk-secondary"
-      ],
-      "targets": {
-        "dingtalk-primary": {
-          "status": "sent",
-          "attemptedAt": "2026-10-08T13:23:58.986Z",
-          "sentAt": "2026-10-08T13:23:58.986Z",
-          "error": ""
-        },
-        "dingtalk-secondary": {
-          "status": "sent",
-          "attemptedAt": "2026-10-08T13:23:59.442Z",
-          "sentAt": "2026-10-08T13:23:59.442Z",
-          "error": ""
-        }
-      }
-    },
     "a1f9ec73e6c08ee9b66bd743cceeb45fc2fd0b1a6b1b3ce7b109d58f722bfed2": {
       "kind": "event-change",
       "title": "高尔夫赛事报名开始提醒",
@@ -2540,6 +2515,31 @@
           "status": "sent",
           "attemptedAt": "2026-12-08T05:08:20.188Z",
           "sentAt": "2026-12-08T05:08:20.188Z",
+          "error": ""
+        }
+      }
+    },
+    "bf283147b9473216e09f8b698579ba888b10b3490926c159788d1c7dd4b62db5": {
+      "kind": "source-health",
+      "title": "高尔夫赛历信息源健康提醒",
+      "markdown": "### 高尔夫赛历信息源健康提醒\n检测时间：2026/12/8 13:36:43\n\n**【恢复】1 个信息源已恢复**\n- 中高协官方公告｜本次抓取 0 条\n\n[查看自动任务](https://zhonghongwei668-png.github.io/golf-event-board/)",
+      "createdAt": "2026-12-08T05:37:01.125Z",
+      "updatedAt": "2026-12-08T05:37:02.823Z",
+      "expectedTargetIds": [
+        "dingtalk-primary",
+        "dingtalk-secondary"
+      ],
+      "targets": {
+        "dingtalk-primary": {
+          "status": "sent",
+          "attemptedAt": "2026-12-08T05:37:02.364Z",
+          "sentAt": "2026-12-08T05:37:02.364Z",
+          "error": ""
+        },
+        "dingtalk-secondary": {
+          "status": "sent",
+          "attemptedAt": "2026-12-08T05:37:02.823Z",
+          "sentAt": "2026-12-08T05:37:02.823Z",
           "error": ""
         }
       }
