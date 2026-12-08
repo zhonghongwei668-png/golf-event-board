@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:08:17.924Z",
+  "generatedAt": "2026-12-08T16:08:12.861Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -25329,8 +25329,8 @@
       "registrationClosed": false,
       "registrationStatusAuthoritative": false,
       "competitionGrade": "",
-      "statusCode": "pending",
-      "statusLabel": "待开放",
+      "statusCode": "running",
+      "statusLabel": "比赛中",
       "sourceSystem": "CLPGA官网接口",
       "scheduleAuthority": "official_api",
       "seriesLabel": "",
