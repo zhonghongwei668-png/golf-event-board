@@ -590,15 +590,8 @@ async function main() {
     const incomingAnnouncements = await fetchDazhengAnnouncements(events, {
       onWarnings: (incoming) => { announcementWarnings = incoming; }
     });
-    const previousCount = Number.isFinite(previousAnnouncementHealth.itemCount)
-      ? previousAnnouncementHealth.itemCount
-      : previousDazhengAnnouncements.length;
-    const anomaly = detectCountAnomaly(previousCount, incomingAnnouncements.length, {
-      minimumPrevious: 20,
-      minimumDrop: 10,
-      minimumRatio: 0.5
-    });
-    if (anomaly) throw new Error(anomaly);
+    // 公告源「零可行动条目」是正常业务态，不再用 detectCountAnomaly 误判；
+    // 分页读取失败（announcementWarnings）才是真故障，仍会 degraded。
     announcements = mergeAnnouncementHistory(
       incomingAnnouncements,
       previousDazhengAnnouncements,
@@ -640,15 +633,8 @@ async function main() {
   const previousCgaAnnouncementHealth = previousHealth.sources?.cgaAnnouncements || {};
   try {
     const incoming = await fetchCgaAnnouncements(events);
-    const previousCount = Number.isFinite(previousCgaAnnouncementHealth.itemCount)
-      ? previousCgaAnnouncementHealth.itemCount
-      : previousCgaAnnouncements.length;
-    const anomaly = detectCountAnomaly(previousCount, incoming.length, {
-      minimumPrevious: 8,
-      minimumDrop: 5,
-      minimumRatio: 0.5
-    });
-    if (anomaly) throw new Error(anomaly);
+    // 公告源「零可行动条目」是正常业务态（可行动公告会自然过期下架），
+    // 不再用 detectCountAnomaly 误判为故障；真故障由 fetch/解析抛错兜底。
     announcements.push(...mergeAnnouncementHistory(
       incoming,
       previousCgaAnnouncements,
@@ -678,15 +664,8 @@ async function main() {
   const previousRungolfAnnouncementHealth = previousHealth.sources?.rungolfAnnouncements || {};
   try {
     const incoming = await fetchRungolfAnnouncements(events);
-    const previousCount = Number.isFinite(previousRungolfAnnouncementHealth.itemCount)
-      ? previousRungolfAnnouncementHealth.itemCount
-      : previousRungolfAnnouncements.length;
-    const anomaly = detectCountAnomaly(previousCount, incoming.length, {
-      minimumPrevious: 4,
-      minimumDrop: 2,
-      minimumRatio: 0.5
-    });
-    if (anomaly) throw new Error(anomaly);
+    // 公告源「零可行动条目」是正常业务态，不再用 detectCountAnomaly 误判；
+    // 真故障由 fetch/解析抛错兜底。
     announcements.push(...mergeAnnouncementHistory(
       incoming,
       previousRungolfAnnouncements,
