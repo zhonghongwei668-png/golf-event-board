@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T07:08:30.628Z",
+  "updatedAt": "2026-12-09T09:08:13.340Z",
   "seenOpenEventKeys": {
     "external:dazheng:4833": "2026-07-10T07:52:02.900Z",
     "external:dazheng:4866": "2026-07-10T07:52:02.900Z",
@@ -1044,31 +1044,6 @@
     "external:dazheng:5372": "2026-12-03T02:08:10.786Z"
   },
   "messages": {
-    "272a629e66867ee822f95495a4ad584208f3f7e6859dcc7a5b17528107dfda71": {
-      "kind": "event-change",
-      "title": "高尔夫赛事报名开始提醒",
-      "markdown": "### 高尔夫赛事报名开始提醒\n更新时间：2026/10/13 14:44:49\n\n**新开放报名 3 场**\n- **【重点】新开放报名｜2026-11-08｜2026迈阅青少年高尔夫巡回赛·山东总决赛，[报名入口](https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5282)**\n- **【重点】新开放报名｜2026-11-13 至 2026-11-15｜中国女子精英赛，[报名入口](https://www.clpga.org/SignUp?lang=cn&mt_id=8118)**\n- **【重点】新开放报名｜2026-11-14｜2026“基石杯”青少年高尔夫国际邀请赛，[报名入口](https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5284)**\n\n[打开赛事日历](https://zhonghongwei668-png.github.io/golf-event-board/)",
-      "createdAt": "2026-10-13T06:44:50.374Z",
-      "updatedAt": "2026-10-13T06:44:52.189Z",
-      "expectedTargetIds": [
-        "dingtalk-primary",
-        "dingtalk-secondary"
-      ],
-      "targets": {
-        "dingtalk-primary": {
-          "status": "sent",
-          "attemptedAt": "2026-10-13T06:44:51.654Z",
-          "sentAt": "2026-10-13T06:44:51.654Z",
-          "error": ""
-        },
-        "dingtalk-secondary": {
-          "status": "sent",
-          "attemptedAt": "2026-10-13T06:44:52.189Z",
-          "sentAt": "2026-10-13T06:44:52.189Z",
-          "error": ""
-        }
-      }
-    },
     "942219825af1947147dc359c995cc7a112caffa423a59effb2167eeb61ff203c": {
       "kind": "event-change",
       "title": "高尔夫赛事报名开始提醒",
@@ -2540,6 +2515,31 @@
           "status": "sent",
           "attemptedAt": "2026-12-09T07:08:30.628Z",
           "sentAt": "2026-12-09T07:08:30.628Z",
+          "error": ""
+        }
+      }
+    },
+    "46e22cb898d8363678afe04b0f2924846442ca1c4faee1e7322d413354b3f459": {
+      "kind": "source-health",
+      "title": "高尔夫赛历信息源健康提醒",
+      "markdown": "### 高尔夫赛历信息源健康提醒\n检测时间：2026/12/9 17:07:54\n\n**【恢复】1 个信息源已恢复**\n- 中高协官方公告｜本次抓取 0 条\n\n[查看自动任务](https://zhonghongwei668-png.github.io/golf-event-board/)",
+      "createdAt": "2026-12-09T09:08:12.197Z",
+      "updatedAt": "2026-12-09T09:08:13.340Z",
+      "expectedTargetIds": [
+        "dingtalk-primary",
+        "dingtalk-secondary"
+      ],
+      "targets": {
+        "dingtalk-primary": {
+          "status": "sent",
+          "attemptedAt": "2026-12-09T09:08:12.863Z",
+          "sentAt": "2026-12-09T09:08:12.863Z",
+          "error": ""
+        },
+        "dingtalk-secondary": {
+          "status": "sent",
+          "attemptedAt": "2026-12-09T09:08:13.340Z",
+          "sentAt": "2026-12-09T09:08:13.340Z",
           "error": ""
         }
       }
