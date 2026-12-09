@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T00:08:15.347Z",
+  "updatedAt": "2026-12-09T01:08:13.898Z",
   "seenOpenEventKeys": {
     "external:dazheng:4833": "2026-07-10T07:52:02.900Z",
     "external:dazheng:4866": "2026-07-10T07:52:02.900Z",
@@ -1044,31 +1044,6 @@
     "external:dazheng:5372": "2026-12-03T02:08:10.786Z"
   },
   "messages": {
-    "65e248ea4be674471d41387b00a04e05126cea5cb97df77c8869983daf3cbaba": {
-      "kind": "event-change",
-      "title": "高尔夫赛事报名开始提醒",
-      "markdown": "### 高尔夫赛事报名开始提醒\n更新时间：2026/10/9 21:12:11\n\n**新开放报名 3 场**\n- **【重点】新开放报名｜2026-11-01｜FVF-2026青少年高尔夫嘉年华挑战赛-湖北赛区第四站 -武汉东方站（亲子/配对赛+个人赛+团队赛），[报名入口](https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5278)**\n- **【重点】新开放报名｜2026-11-05 至 2026-11-08｜2026超级荔枝全国业余高尔夫球希望赛-海南站，[报名入口](https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5276)**\n- **【重点】新开放报名｜2026-11-08 至 2026-11-09｜FVF-2026青少年高尔夫嘉年华挑战赛广州赛区第十二站-佛山云东海站（亲子/师徒/好朋友配对赛+个人赛+团队赛），[报名入口](https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5277)**\n\n[打开赛事日历](https://zhonghongwei668-png.github.io/golf-event-board/)",
-      "createdAt": "2026-10-09T13:12:12.955Z",
-      "updatedAt": "2026-10-09T13:12:14.240Z",
-      "expectedTargetIds": [
-        "dingtalk-primary",
-        "dingtalk-secondary"
-      ],
-      "targets": {
-        "dingtalk-primary": {
-          "status": "sent",
-          "attemptedAt": "2026-10-09T13:12:13.767Z",
-          "sentAt": "2026-10-09T13:12:13.767Z",
-          "error": ""
-        },
-        "dingtalk-secondary": {
-          "status": "sent",
-          "attemptedAt": "2026-10-09T13:12:14.240Z",
-          "sentAt": "2026-10-09T13:12:14.240Z",
-          "error": ""
-        }
-      }
-    },
     "1f0f5feade36ec5b51831c61479c9e3c1c920a2ae627ea391f73323e6f017e0a": {
       "kind": "event-change",
       "title": "高尔夫赛事报名开始提醒",
@@ -2540,6 +2515,31 @@
           "status": "sent",
           "attemptedAt": "2026-12-09T00:08:15.347Z",
           "sentAt": "2026-12-09T00:08:15.347Z",
+          "error": ""
+        }
+      }
+    },
+    "37eafdc0081cd763d20f4bbbe2bb93f9d240c223a906b8ef7f2bec9f8be92ff4": {
+      "kind": "source-health",
+      "title": "高尔夫赛历信息源健康提醒",
+      "markdown": "### 高尔夫赛历信息源健康提醒\n检测时间：2026/12/9 09:07:53\n\n**【恢复】1 个信息源已恢复**\n- 中高协官方公告｜本次抓取 0 条\n\n[查看自动任务](https://zhonghongwei668-png.github.io/golf-event-board/)",
+      "createdAt": "2026-12-09T01:08:12.293Z",
+      "updatedAt": "2026-12-09T01:08:13.898Z",
+      "expectedTargetIds": [
+        "dingtalk-primary",
+        "dingtalk-secondary"
+      ],
+      "targets": {
+        "dingtalk-primary": {
+          "status": "sent",
+          "attemptedAt": "2026-12-09T01:08:13.420Z",
+          "sentAt": "2026-12-09T01:08:13.420Z",
+          "error": ""
+        },
+        "dingtalk-secondary": {
+          "status": "sent",
+          "attemptedAt": "2026-12-09T01:08:13.898Z",
+          "sentAt": "2026-12-09T01:08:13.898Z",
           "error": ""
         }
       }
