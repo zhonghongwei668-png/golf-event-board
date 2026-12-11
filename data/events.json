@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:08:21.687Z",
+  "generatedAt": "2026-12-11T09:08:10.469Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -12,9 +12,7 @@
     "dazheng": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_list",
     "dazhengAnnouncements": "https://www.bwvip.com/default.php?g=m&m=arc&a=arc_list"
   },
-  "warnings": [
-    "中高协官方公告: fetch failed"
-  ],
+  "warnings": [],
   "categories": {
     "women": {
       "label": "女子赛",
@@ -23030,7 +23028,7 @@
       "name": "2026年江西省青少年高尔夫球冠军赛",
       "startDate": "2026-11-20",
       "endDate": "2026-11-22",
-      "location": "江西省共青城市",
+      "location": "庐山国际高尔夫球会",
       "sourceUrl": "https://www.cgagolf.org.cn/game_young.html",
       "sourceLinks": [
         {
@@ -26323,7 +26321,7 @@
       "name": "2026珠海·横琴ParTeen标杆少年高尔夫系列赛总决赛（WAGR积分赛）",
       "startDate": "2026-12-19",
       "endDate": "2026-12-20",
-      "location": "珠海东方高尔夫球会",
+      "location": "广东珠海国际高尔夫俱乐部",
       "sourceUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5357",
       "sourceLinks": [
         {
