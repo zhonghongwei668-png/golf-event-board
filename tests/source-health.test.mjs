@@ -5,6 +5,8 @@ import {
   detectCountAnomaly,
   healthySourceState,
   shouldAlertFailure,
+  shouldAlertSource,
+  shouldAlertSourceRecovery,
   summarizeSourceHealth
 } from "../scripts/lib/source-health.mjs";
 import { buildSourceHealthNotification } from "../scripts/notify-changes.mjs";
@@ -57,4 +59,48 @@ test("formats source degradation and recovery notifications", () => {
   assert.match(markdown, /【报警】1 个信息源更新异常/);
   assert.match(markdown, /中高协青少年.*502/);
   assert.match(markdown, /【恢复】1 个信息源已恢复/);
+});
+
+test("advisory announcement sources never spam alerts on transient failures", () => {
+  // 单次/少量网络抖动不算告警
+  assert.equal(shouldAlertSource("cgaAnnouncements", 1), false);
+  assert.equal(shouldAlertSource("cgaAnnouncements", 5), false);
+  assert.equal(shouldAlertSource("cgaAnnouncements", 11), false);
+  // 长期连续失败才提醒一次
+  assert.equal(shouldAlertSource("cgaAnnouncements", 12), true);
+  assert.equal(shouldAlertSource("cgaAnnouncements", 13), false);
+});
+
+test("critical event sources keep the sensitive alert cadence", () => {
+  assert.equal(shouldAlertSource("cgaJunior", 1), true);
+  assert.equal(shouldAlertSource("cgaJunior", 2), false);
+  assert.equal(shouldAlertSource("cgaJunior", 3), true);
+  assert.equal(shouldAlertSource("dazheng", 12), true);
+});
+
+test("recovery alerts: advisory only after a long outage, critical always", () => {
+  assert.equal(shouldAlertSourceRecovery("cgaAnnouncements", { recovered: true, recoveredFromFailures: 1 }), false);
+  assert.equal(shouldAlertSourceRecovery("cgaAnnouncements", { recovered: true, recoveredFromFailures: 12 }), true);
+  assert.equal(shouldAlertSourceRecovery("dazheng", { recovered: true, recoveredFromFailures: 1 }), true);
+});
+
+test("advisory source degradation does not mark overall health degraded", () => {
+  const summary = summarizeSourceHealth({
+    cgaJunior: { status: "healthy", consecutiveFailures: 0 },
+    cgaAnnouncements: { status: "degraded", consecutiveFailures: 1, error: "fetch failed" }
+  });
+  assert.equal(summary.overallStatus, "healthy");
+  assert.equal(summary.degradedCount, 0);
+  assert.equal(summary.advisoryDegradedCount, 1);
+});
+
+test("advisory-only degradation produces no health notification", () => {
+  const markdown = buildSourceHealthNotification({
+    checkedAt: "2026-12-11T09:00:00.000Z",
+    sources: {
+      cgaAnnouncements: { label: "中高协官方公告", status: "degraded", consecutiveFailures: 1, error: "fetch failed" },
+      cgaJunior: { label: "中高协青少年", status: "healthy", consecutiveFailures: 0, itemCount: 559 }
+    }
+  });
+  assert.equal(markdown, "");
 });

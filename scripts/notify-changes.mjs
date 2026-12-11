@@ -5,7 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHmac } from "node:crypto";
 import { isRegistrationOpenAt, shanghaiDateString } from "../event-logic.js";
-import { shouldAlertFailure } from "./lib/source-health.mjs";
+import { shouldAlertSource, shouldAlertSourceRecovery } from "./lib/source-health.mjs";
 import {
   ensureNotificationMessage,
   hasSeenOpenEvent,
@@ -321,11 +321,17 @@ export function buildOpenRegistrationDigest(currentPayload) {
 }
 
 export function buildSourceHealthNotification(health) {
-  const sources = Object.values(health?.sources || {});
-  const degraded = sources.filter((source) => (
-    source.status === "degraded" && shouldAlertFailure(source.consecutiveFailures)
-  ));
-  const recovered = sources.filter((source) => source.recovered);
+  const entries = Object.entries(health?.sources || {});
+  // 关键源（赛事数据）沿用较敏感的告警频率；公告类附属源只在长期（≥12 小时）失败时提醒，
+  // 避免 cgagolf 等站点的单次网络抖动反复刷屏健康提醒。
+  const degraded = entries
+    .filter(([key, source]) => (
+      source.status === "degraded" && shouldAlertSource(key, source.consecutiveFailures)
+    ))
+    .map(([, source]) => source);
+  const recovered = entries
+    .filter(([key, source]) => shouldAlertSourceRecovery(key, source))
+    .map(([, source]) => source);
   if (!degraded.length && !recovered.length) return "";
 
   const checkedAt = health?.checkedAt
