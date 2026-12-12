@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:08:11.942Z",
+  "generatedAt": "2026-12-12T10:08:24.841Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -12,7 +12,9 @@
     "dazheng": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_list",
     "dazhengAnnouncements": "https://www.bwvip.com/default.php?g=m&m=arc&a=arc_list"
   },
-  "warnings": [],
+  "warnings": [
+    "中高协官方公告: fetch failed"
+  ],
   "categories": {
     "women": {
       "label": "女子赛",
