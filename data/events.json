@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:08:08.963Z",
+  "generatedAt": "2026-12-14T16:08:19.384Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -27423,28 +27423,6 @@
       "matchedEventIds": [
         "2026年中国业余高尔夫球公开赛-2026-12-01"
       ]
-    },
-    {
-      "id": "cga-announcement-2500",
-      "sourceId": "2500",
-      "title": "中国高尔夫球协会关于印发2026年汇丰中国青少年高尔夫球公开赛竞赛规程的通知",
-      "publishedAt": "2026-10-30",
-      "kind": "regulation",
-      "source": "中国高尔夫球协会官方公告",
-      "url": "https://www.cgagolf.org.cn/xnews_details/2500.html",
-      "matchedEventIds": [
-        "汇丰中国青少年高尔夫球公开赛-2026-11-11"
-      ]
-    },
-    {
-      "id": "cga-announcement-2499",
-      "sourceId": "2499",
-      "title": "中国高尔夫球协会关于印发2026年劳力士中国青少年冠军锦标赛竞赛规程的通知",
-      "publishedAt": "2026-10-30",
-      "kind": "regulation",
-      "source": "中国高尔夫球协会官方公告",
-      "url": "https://www.cgagolf.org.cn/xnews_details/2499.html",
-      "matchedEventIds": []
     }
   ]
 }
