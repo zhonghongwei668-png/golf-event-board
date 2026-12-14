@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:08:08.313Z",
+  "generatedAt": "2026-12-14T10:08:19.427Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -25778,7 +25778,7 @@
       "name": "2026浙江省青少年高尔夫球巡回赛总决赛",
       "startDate": "2026-12-12",
       "endDate": "2026-12-13",
-      "location": "绍兴会稽山高尔夫球场",
+      "location": "浙江省绍兴市",
       "sourceUrl": "https://www.cgagolf.org.cn/game_young.html",
       "sourceLinks": [
         {
@@ -25909,6 +25909,40 @@
       "externalIds": {
         "dazheng": "5341"
       },
+      "updatedFromOfficial": true,
+      "notes": ""
+    },
+    {
+      "id": "s10东青巡-星启航积分巡回赛station8总决赛-2026-12-12",
+      "category": "junior",
+      "categoryLabel": "青少年赛",
+      "color": "#c66a1f",
+      "name": "S10东青巡·星启航积分巡回赛station8总决赛",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "location": "东莞峰景高尔夫球会",
+      "sourceUrl": "https://www.cgagolf.org.cn/game_young.html",
+      "sourceLinks": [
+        {
+          "label": "官方信息源",
+          "url": "https://www.cgagolf.org.cn/game_young.html"
+        }
+      ],
+      "signupUrl": "",
+      "signupMethod": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
+      "requirement": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
+      "registrationStart": "",
+      "registrationEnd": "",
+      "registrationText": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
+      "registrationClosed": false,
+      "registrationStatusAuthoritative": false,
+      "competitionGrade": "7",
+      "statusCode": "past",
+      "statusLabel": "已结束",
+      "sourceSystem": "中高协年历接口",
+      "scheduleAuthority": "calendar_api",
+      "seriesLabel": "",
+      "externalIds": {},
       "updatedFromOfficial": true,
       "notes": ""
     },
