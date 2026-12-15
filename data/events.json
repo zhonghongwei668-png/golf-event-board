@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:08:12.549Z",
+  "generatedAt": "2026-12-15T08:08:34.714Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -12,9 +12,7 @@
     "dazheng": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_list",
     "dazhengAnnouncements": "https://www.bwvip.com/default.php?g=m&m=arc&a=arc_list"
   },
-  "warnings": [
-    "中高协官方公告: fetch failed"
-  ],
+  "warnings": [],
   "categories": {
     "women": {
       "label": "女子赛",
@@ -25375,43 +25373,6 @@
       "notes": ""
     },
     {
-      "id": "dazheng-5348",
-      "category": "junior",
-      "categoryLabel": "青少年赛",
-      "color": "#c66a1f",
-      "name": "“Uswing果岭阅读魔镜”第12届深圳青少年公开赛·总决赛",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-13",
-      "location": "广东东莞观澜湖 利百特球场",
-      "sourceUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5348",
-      "sourceLinks": [
-        {
-          "label": "大正赛事详情",
-          "url": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5348"
-        }
-      ],
-      "signupUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5348",
-      "signupMethod": "大正高尔夫赛事详情显示报名已结束；平台展示报名期 2026-11-16 至 2026-12-11。",
-      "requirement": "年龄、组别、差点、会员资格和费用以大正赛事详情及主办方最新通知为准。",
-      "registrationStart": "2026-11-16",
-      "registrationEnd": "2026-12-11",
-      "registrationText": "2026年11月16日 ~ 12月11日",
-      "registrationOpen": false,
-      "registrationClosed": true,
-      "registrationStatusAuthoritative": true,
-      "competitionGrade": "",
-      "statusCode": "past",
-      "statusLabel": "已结束",
-      "sourceSystem": "大正高尔夫 · 青少赛-大正高尔夫",
-      "scheduleAuthority": "signup_detail",
-      "seriesLabel": "青少赛-大正高尔夫",
-      "externalIds": {
-        "dazheng": "5348"
-      },
-      "updatedFromOfficial": true,
-      "notes": ""
-    },
-    {
       "id": "dazheng-5326",
       "category": "junior",
       "categoryLabel": "青少年赛",
@@ -25841,36 +25802,43 @@
       "notes": ""
     },
     {
-      "id": "第12届深圳青少年公开赛-第8站-总决赛-2026-12-12",
+      "id": "第12届深圳青少年公开赛-总决赛-2026-12-12",
       "category": "junior",
       "categoryLabel": "青少年赛",
       "color": "#c66a1f",
-      "name": "第12届深圳青少年公开赛 第8站 总决赛",
+      "name": "第12届深圳青少年公开赛·总决赛",
       "startDate": "2026-12-12",
       "endDate": "2026-12-13",
-      "location": "东莞·观澜湖·利百特",
-      "sourceUrl": "https://www.cgagolf.org.cn/game_young.html",
+      "location": "广东东莞观澜湖 利百特球场",
+      "sourceUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5348",
       "sourceLinks": [
         {
           "label": "官方信息源",
           "url": "https://www.cgagolf.org.cn/game_young.html"
+        },
+        {
+          "label": "大正赛事详情",
+          "url": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5348"
         }
       ],
-      "signupUrl": "",
+      "signupUrl": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5348",
       "signupMethod": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
       "requirement": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
-      "registrationStart": "",
-      "registrationEnd": "",
-      "registrationText": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
-      "registrationClosed": false,
-      "registrationStatusAuthoritative": false,
+      "registrationStart": "2026-11-16",
+      "registrationEnd": "2026-12-11",
+      "registrationText": "2026年11月16日 ~ 12月11日",
+      "registrationOpen": false,
+      "registrationClosed": true,
+      "registrationStatusAuthoritative": true,
       "competitionGrade": "5",
       "statusCode": "past",
       "statusLabel": "已结束",
-      "sourceSystem": "中高协年历接口",
-      "scheduleAuthority": "calendar_api",
-      "seriesLabel": "",
-      "externalIds": {},
+      "sourceSystem": "中高协年历接口 + 大正高尔夫 · 青少赛-大正高尔夫",
+      "scheduleAuthority": "signup_detail",
+      "seriesLabel": "青少赛-大正高尔夫",
+      "externalIds": {
+        "dazheng": "5348"
+      },
       "updatedFromOfficial": true,
       "notes": ""
     },
