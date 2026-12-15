@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:08:08.795Z",
+  "generatedAt": "2026-12-15T16:08:22.845Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -26082,8 +26082,8 @@
       "registrationClosed": true,
       "registrationStatusAuthoritative": true,
       "competitionGrade": "",
-      "statusCode": "closed",
-      "statusLabel": "报名截止",
+      "statusCode": "running",
+      "statusLabel": "比赛中",
       "sourceSystem": "大正高尔夫 · 青少赛-超级荔枝",
       "scheduleAuthority": "signup_detail",
       "seriesLabel": "青少赛-超级荔枝",
@@ -26123,8 +26123,8 @@
       "registrationClosed": false,
       "registrationStatusAuthoritative": false,
       "competitionGrade": "",
-      "statusCode": "pending",
-      "statusLabel": "待开放",
+      "statusCode": "running",
+      "statusLabel": "比赛中",
       "sourceSystem": "CLPGA官网/人工核实 + CLPGA官网接口",
       "scheduleAuthority": "official_api",
       "seriesLabel": "",
