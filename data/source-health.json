@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T23:08:17.508Z",
+  "checkedAt": "2026-12-19T00:07:58.573Z",
   "overallStatus": "healthy",
   "degradedCount": 0,
   "advisoryDegradedCount": 0,
@@ -8,12 +8,12 @@
     "clpga": {
       "label": "CLPGA",
       "status": "healthy",
-      "checkedAt": "2026-12-18T23:08:17.508Z",
-      "lastSuccessAt": "2026-12-18T23:08:17.508Z",
+      "checkedAt": "2026-12-19T00:07:58.573Z",
+      "lastSuccessAt": "2026-12-19T00:07:58.573Z",
       "consecutiveFailures": 0,
       "itemCount": 16,
       "previousItemCount": 16,
-      "durationMs": 2733,
+      "durationMs": 2572,
       "recovered": false,
       "recoveredFromFailures": 0,
       "error": ""
@@ -21,12 +21,12 @@
     "cgaAmateur": {
       "label": "中高协业余",
       "status": "healthy",
-      "checkedAt": "2026-12-18T23:08:17.508Z",
-      "lastSuccessAt": "2026-12-18T23:08:17.508Z",
+      "checkedAt": "2026-12-19T00:07:58.573Z",
+      "lastSuccessAt": "2026-12-19T00:07:58.573Z",
       "consecutiveFailures": 0,
       "itemCount": 21,
       "previousItemCount": 21,
-      "durationMs": 977,
+      "durationMs": 1512,
       "recovered": false,
       "recoveredFromFailures": 0,
       "error": ""
@@ -34,12 +34,12 @@
     "cgaJunior": {
       "label": "中高协青少年",
       "status": "healthy",
-      "checkedAt": "2026-12-18T23:08:17.508Z",
-      "lastSuccessAt": "2026-12-18T23:08:17.508Z",
+      "checkedAt": "2026-12-19T00:07:58.573Z",
+      "lastSuccessAt": "2026-12-19T00:07:58.573Z",
       "consecutiveFailures": 0,
       "itemCount": 566,
       "previousItemCount": 566,
-      "durationMs": 986,
+      "durationMs": 2252,
       "recovered": false,
       "recoveredFromFailures": 0,
       "error": ""
@@ -47,12 +47,12 @@
     "dazheng": {
       "label": "大正高尔夫",
       "status": "healthy",
-      "checkedAt": "2026-12-18T23:08:17.508Z",
-      "lastSuccessAt": "2026-12-18T23:08:17.508Z",
+      "checkedAt": "2026-12-19T00:07:58.573Z",
+      "lastSuccessAt": "2026-12-19T00:07:58.573Z",
       "consecutiveFailures": 0,
       "itemCount": 338,
       "previousItemCount": 338,
-      "durationMs": 2716,
+      "durationMs": 3378,
       "recovered": false,
       "recoveredFromFailures": 0,
       "error": ""
@@ -60,12 +60,12 @@
     "dazhengAnnouncements": {
       "label": "大正官方公告",
       "status": "healthy",
-      "checkedAt": "2026-12-18T23:08:17.508Z",
-      "lastSuccessAt": "2026-12-18T23:08:17.508Z",
+      "checkedAt": "2026-12-19T00:07:58.573Z",
+      "lastSuccessAt": "2026-12-19T00:07:58.573Z",
       "consecutiveFailures": 0,
       "itemCount": 0,
       "previousItemCount": 0,
-      "durationMs": 687,
+      "durationMs": 784,
       "recovered": false,
       "recoveredFromFailures": 0,
       "error": ""
@@ -73,12 +73,12 @@
     "cgaAnnouncements": {
       "label": "中高协官方公告",
       "status": "healthy",
-      "checkedAt": "2026-12-18T23:08:17.508Z",
-      "lastSuccessAt": "2026-12-18T23:08:17.508Z",
+      "checkedAt": "2026-12-19T00:07:58.573Z",
+      "lastSuccessAt": "2026-12-19T00:07:58.573Z",
       "consecutiveFailures": 0,
       "itemCount": 0,
       "previousItemCount": 0,
-      "durationMs": 1593,
+      "durationMs": 1994,
       "recovered": false,
       "recoveredFromFailures": 0,
       "error": ""
@@ -86,12 +86,12 @@
     "rungolfAnnouncements": {
       "label": "如歌官方赛事新闻",
       "status": "healthy",
-      "checkedAt": "2026-12-18T23:08:17.508Z",
-      "lastSuccessAt": "2026-12-18T23:08:17.508Z",
+      "checkedAt": "2026-12-19T00:07:58.573Z",
+      "lastSuccessAt": "2026-12-19T00:07:58.573Z",
       "consecutiveFailures": 0,
       "itemCount": 0,
       "previousItemCount": 0,
-      "durationMs": 907,
+      "durationMs": 1026,
       "recovered": false,
       "recoveredFromFailures": 0,
       "error": ""
