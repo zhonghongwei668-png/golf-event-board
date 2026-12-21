@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:08:16.071Z",
+  "generatedAt": "2026-12-21T16:08:33.891Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -26596,8 +26596,8 @@
       "registrationClosed": true,
       "registrationStatusAuthoritative": true,
       "competitionGrade": "",
-      "statusCode": "closed",
-      "statusLabel": "报名截止",
+      "statusCode": "running",
+      "statusLabel": "比赛中",
       "sourceSystem": "大正高尔夫 · 青少赛-嘉年华挑战赛",
       "scheduleAuthority": "signup_detail",
       "seriesLabel": "青少赛-嘉年华挑战赛",
@@ -27349,18 +27349,6 @@
       "url": "https://www.cgagolf.org.cn/xnews_details/2511.html",
       "matchedEventIds": [
         "2026-冯珊珊杯-国际青少年高尔夫球锦标赛-2026-12-07"
-      ]
-    },
-    {
-      "id": "cga-announcement-2507",
-      "sourceId": "2507",
-      "title": "中国高尔夫球协会关于印发《2026年中国业余高尔夫球公开赛竞赛规程》的通知",
-      "publishedAt": "2026-11-06",
-      "kind": "regulation",
-      "source": "中国高尔夫球协会官方公告",
-      "url": "https://www.cgagolf.org.cn/xnews_details/2507.html",
-      "matchedEventIds": [
-        "2026年中国业余高尔夫球公开赛-2026-12-01"
       ]
     }
   ]
