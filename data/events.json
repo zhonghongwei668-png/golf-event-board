@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:08:10.587Z",
+  "generatedAt": "2026-12-21T03:08:16.071Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -25305,6 +25305,40 @@
       "notes": ""
     },
     {
+      "id": "2027whs-中国区-青少年高尔夫差点巡回赛-区域总决赛-2026-12-12",
+      "category": "junior",
+      "categoryLabel": "青少年赛",
+      "color": "#c66a1f",
+      "name": "《2027WHS（中国区）青少年高尔夫差点巡回赛•区域总决赛》",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "location": "南宁青秀山国际高尔夫球会",
+      "sourceUrl": "https://www.cgagolf.org.cn/game_young.html",
+      "sourceLinks": [
+        {
+          "label": "官方信息源",
+          "url": "https://www.cgagolf.org.cn/game_young.html"
+        }
+      ],
+      "signupUrl": "",
+      "signupMethod": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
+      "requirement": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
+      "registrationStart": "",
+      "registrationEnd": "",
+      "registrationText": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
+      "registrationClosed": false,
+      "registrationStatusAuthoritative": false,
+      "competitionGrade": "4",
+      "statusCode": "past",
+      "statusLabel": "已结束",
+      "sourceSystem": "中高协年历接口",
+      "scheduleAuthority": "calendar_api",
+      "seriesLabel": "",
+      "externalIds": {},
+      "updatedFromOfficial": true,
+      "notes": ""
+    },
+    {
       "id": "dazheng-5326",
       "category": "junior",
       "categoryLabel": "青少年赛",
@@ -26402,7 +26436,7 @@
       "name": "2026上海市青少年高尔夫球挑战赛 暨 上海平安人寿杯 第五站",
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
-      "location": "PGA安灜（森林）",
+      "location": "上海PGA安瀛高尔夫俱乐部",
       "sourceUrl": "https://www.cgagolf.org.cn/game_young.html",
       "sourceLinks": [
         {
@@ -26715,40 +26749,6 @@
       "externalIds": {
         "dazheng": "5347"
       },
-      "updatedFromOfficial": true,
-      "notes": ""
-    },
-    {
-      "id": "2027whs-中国区-青少年高尔夫差点巡回赛-区域总决赛-2026-12-26",
-      "category": "junior",
-      "categoryLabel": "青少年赛",
-      "color": "#c66a1f",
-      "name": "《2027WHS（中国区）青少年高尔夫差点巡回赛•区域总决赛》",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-27",
-      "location": "南宁青秀山球会",
-      "sourceUrl": "https://www.cgagolf.org.cn/game_young.html",
-      "sourceLinks": [
-        {
-          "label": "官方信息源",
-          "url": "https://www.cgagolf.org.cn/game_young.html"
-        }
-      ],
-      "signupUrl": "",
-      "signupMethod": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
-      "requirement": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
-      "registrationStart": "",
-      "registrationEnd": "",
-      "registrationText": "通常要求6-18岁、业余身份、有效中高协电子会员卡/身份证明；以单项规程为准。",
-      "registrationClosed": false,
-      "registrationStatusAuthoritative": false,
-      "competitionGrade": "4",
-      "statusCode": "watch",
-      "statusLabel": "关注公告",
-      "sourceSystem": "中高协年历接口",
-      "scheduleAuthority": "calendar_api",
-      "seriesLabel": "",
-      "externalIds": {},
       "updatedFromOfficial": true,
       "notes": ""
     },
