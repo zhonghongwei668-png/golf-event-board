@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T02:08:18.288Z",
+  "updatedAt": "2026-12-22T16:08:17.111Z",
   "seenOpenEventKeys": {
     "external:dazheng:4833": "2026-07-10T07:52:02.900Z",
     "external:dazheng:4866": "2026-07-10T07:52:02.900Z",
@@ -1047,31 +1047,6 @@
     "external:dazheng:5381": "2026-12-16T02:08:15.952Z"
   },
   "messages": {
-    "8ce181743db1a6f272b9368be7b46c68014d303c7c35379ff6914eff0e8b5657": {
-      "kind": "event-change",
-      "title": "高尔夫赛事报名开始提醒",
-      "markdown": "### 高尔夫赛事报名开始提醒\n更新时间：2026/10/17 02:01:06\n\n**新开放报名 1 场**\n- **【重点】新开放报名｜2026-11-22｜2026迈阅青少年高尔夫巡回赛·浙江总决赛，[报名入口](https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_detail&event_id=5291)**\n\n[打开赛事日历](https://zhonghongwei668-png.github.io/golf-event-board/)",
-      "createdAt": "2026-10-16T18:01:07.621Z",
-      "updatedAt": "2026-10-16T18:01:09.059Z",
-      "expectedTargetIds": [
-        "dingtalk-primary",
-        "dingtalk-secondary"
-      ],
-      "targets": {
-        "dingtalk-primary": {
-          "status": "sent",
-          "attemptedAt": "2026-10-16T18:01:08.543Z",
-          "sentAt": "2026-10-16T18:01:08.543Z",
-          "error": ""
-        },
-        "dingtalk-secondary": {
-          "status": "sent",
-          "attemptedAt": "2026-10-16T18:01:09.059Z",
-          "sentAt": "2026-10-16T18:01:09.059Z",
-          "error": ""
-        }
-      }
-    },
     "49e27d6917f0cdb7e3f264ebf9f3f620d799bb10317dedd4358a21a701bae7da": {
       "kind": "event-change",
       "title": "高尔夫赛事报名开始提醒",
@@ -2543,6 +2518,31 @@
           "status": "sent",
           "attemptedAt": "2026-12-16T02:08:18.288Z",
           "sentAt": "2026-12-16T02:08:18.288Z",
+          "error": ""
+        }
+      }
+    },
+    "16c32b46a20d86533d7d620beb2774a76cefbb353fc2c49a0d66602714879b34": {
+      "kind": "source-health",
+      "title": "高尔夫赛历信息源健康提醒",
+      "markdown": "### 高尔夫赛历信息源健康提醒\n检测时间：2026/12/23 00:07:56\n\n**【报警】1 个信息源更新异常**\n- 中高协官方公告｜连续失败 12 次｜430 Unknown Status for https://www.cgagolf.org.cn/society/c-_detailId%3D19827639.html\n\n[查看自动任务](https://zhonghongwei668-png.github.io/golf-event-board/)",
+      "createdAt": "2026-12-22T16:08:15.689Z",
+      "updatedAt": "2026-12-22T16:08:17.111Z",
+      "expectedTargetIds": [
+        "dingtalk-primary",
+        "dingtalk-secondary"
+      ],
+      "targets": {
+        "dingtalk-primary": {
+          "status": "sent",
+          "attemptedAt": "2026-12-22T16:08:16.608Z",
+          "sentAt": "2026-12-22T16:08:16.608Z",
+          "error": ""
+        },
+        "dingtalk-secondary": {
+          "status": "sent",
+          "attemptedAt": "2026-12-22T16:08:17.111Z",
+          "sentAt": "2026-12-22T16:08:17.111Z",
           "error": ""
         }
       }
