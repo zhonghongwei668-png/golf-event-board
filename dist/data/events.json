@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:08:17.295Z",
+  "generatedAt": "2026-12-23T00:08:12.345Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -13,7 +13,7 @@
     "dazhengAnnouncements": "https://www.bwvip.com/default.php?g=m&m=arc&a=arc_list"
   },
   "warnings": [
-    "中高协官方公告: fetch failed"
+    "中高协官方公告: 430 Unknown Status for https://www.cgagolf.org.cn/society/c-_detailId%3D19827639.html"
   ],
   "categories": {
     "women": {
