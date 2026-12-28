@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:08:27.983Z",
+  "generatedAt": "2026-12-28T10:08:25.799Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -12,7 +12,9 @@
     "dazheng": "https://www.bwvip.com/default.php?g=m&m=baoming&a=baoming_list",
     "dazhengAnnouncements": "https://www.bwvip.com/default.php?g=m&m=arc&a=arc_list"
   },
-  "warnings": [],
+  "warnings": [
+    "中高协官方公告: fetch failed"
+  ],
   "categories": {
     "women": {
       "label": "女子赛",
@@ -26584,7 +26586,7 @@
       "name": "海南省青少年高尔夫球精英赛（SLGS超级荔枝系列赛）",
       "startDate": "2026-12-25",
       "endDate": "2026-12-27",
-      "location": "海口观澜湖高尔夫球会2号场",
+      "location": "海口",
       "sourceUrl": "https://www.cgagolf.org.cn/game_young.html",
       "sourceLinks": [
         {
