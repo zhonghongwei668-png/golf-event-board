@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:08:19.922Z",
+  "generatedAt": "2026-12-31T04:08:14.788Z",
   "year": 2026,
   "sources": {
     "clpga": "https://www.clpga.org/MatchList?lang=cn",
@@ -27372,5 +27372,16 @@
       "notes": ""
     }
   ],
-  "announcements": []
+  "announcements": [
+    {
+      "id": "cga-announcement-2553",
+      "sourceId": "2553",
+      "title": "中国高尔夫球协会关于印发2027年超级荔枝全国业余高尔夫球希望赛竞赛总规程的通知",
+      "publishedAt": "2026-12-29",
+      "kind": "regulation",
+      "source": "中国高尔夫球协会官方公告",
+      "url": "https://www.cgagolf.org.cn/xnews_details/2553.html",
+      "matchedEventIds": []
+    }
+  ]
 }
